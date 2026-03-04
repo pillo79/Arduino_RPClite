@@ -11,8 +11,11 @@
 #ifndef RPCLITE_DECODER_H
 #define RPCLITE_DECODER_H
 
+#include "Arduino.h"
+
 // MsgPack log level
 #define DEBUGLOG_DEFAULT_LOG_LEVEL_WARN
+#define DEBUGLOG_DEFAULT_ARDUINO_STREAM ARDUINO_CONSOLE_SERIAL
 
 #include "MsgPack.h"
 #include "transport.h"

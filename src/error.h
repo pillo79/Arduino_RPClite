@@ -12,12 +12,15 @@
 #ifndef RPCLITE_ERROR_H
 #define RPCLITE_ERROR_H
 
-#include <utility>
+#include "Arduino.h"
 
 // MsgPack log level
 #define DEBUGLOG_DEFAULT_LOG_LEVEL_WARN
+#define DEBUGLOG_DEFAULT_ARDUINO_STREAM ARDUINO_CONSOLE_SERIAL
 
 #include "MsgPack.h"
+
+#include <utility>
 
 #define NO_ERR                   0x00
 #define PARSING_ERR              0xFC
